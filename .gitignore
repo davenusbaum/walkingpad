@@ -2,3 +2,5 @@ __pycache__/
 *.log
 settings.json
 pad_address
+status.json
+status.json.tmp
